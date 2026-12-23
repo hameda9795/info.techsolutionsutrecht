@@ -285,8 +285,8 @@ export interface CompanyInfo {
 
 export const COMPANY_INFO: CompanyInfo = {
   name: 'TechSolutionsUtrecht',
-  website: 'https://www.techsolutionsutrecht.nl/',
-  phone: '+31 623434286',
+  website: 'https://techsolutionsutrecht.nl/',
+  phone: '+31 6 25518708',
   kvk: '99202301',
   vatId: 'NL005375937B46',
   email: 'info@techsolutionsutrecht.nl',
