@@ -11,7 +11,7 @@
 
 - **Name:** TechsolushionsUtrecht
 - **Website:** https://www.techsolutionsutrecht.nl/
-- **Phone:** +31 623434286
+- **Phone:** +31 6 25518708
 - **KVK Number:** 99202301
 - **Email:** info@techsolutionsutrecht.nl
 
